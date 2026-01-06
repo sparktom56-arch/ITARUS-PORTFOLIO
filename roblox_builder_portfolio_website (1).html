@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Itarus Studios | Roblox Development Group</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #000000;
+      color: #ffffff;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    header {
+      padding: 120px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #0ea5e9, #1e3a8a);
+      animation: fadeIn 1s ease-in;
+    }
+    header h1 {
+      font-size: 3.8rem;
+      margin-bottom: 12px;
+    }
+    header p {
+      font-size: 1.35rem;
+      max-width: 780px;
+      margin: 0 auto;
+      color: #e5e7eb;
+    }
+    section {
+      padding: 90px 20px;
+      max-width: 1200px;
+      margin: auto;
+      animation: fadeUp 0.8s ease-in;
+    }
+    h2 {
+      font-size: 2.6rem;
+      margin-bottom: 45px;
+      text-align: center;
+      color: #38bdf8;
+    }
+    .about {
+      max-width: 880px;
+      margin: auto;
+      text-align: center;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 32px;
+    }
+    .card {
+      background: #020617;
+      border-radius: 20px;
+      padding: 26px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.55);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 25px 60px rgba(0,0,0,0.7);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 16px;
+      margin-bottom: 16px;
+    }
+    .card h3 {
+      margin: 10px 0 6px;
+      color: #7dd3fc;
+    }
+    .services ul {
+      list-style: none;
+      padding: 0;
+      max-width: 760px;
+      margin: auto;
+    }
+    .services li {
+      margin: 15px 0;
+      padding-left: 30px;
+      position: relative;
+    }
+    .services li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: #38bdf8;
+    }
+    .process, .team, .pricing {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 32px;
+      text-align: center;
+    }
+    .process div, .team div, .pricing div {
+      background: #020617;
+      padding: 32px;
+      border-radius: 20px;
+    }
+    .pricing h3 {
+      color: #7dd3fc;
+    }
+    .testimonial {
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+      background: #020617;
+      padding: 40px;
+      border-radius: 22px;
+    }
+    .contact {
+      text-align: center;
+      max-width: 850px;
+      margin: auto;
+    }
+    .contact a {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 16px 38px;
+      background: #0ea5e9;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 16px;
+      font-weight: bold;
+      transition: transform 0.2s ease;
+    }
+    .contact a:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      padding: 35px;
+      text-align: center;
+      font-size: 0.9rem;
+      background: #020617;
+      color: #94a3b8;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Itarus Studios</h1>
+  <p>A full-service Roblox development studio delivering polished, scalable, and release-ready games.</p>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <div class="about">
+    <p>Itarus Studios is a 10-member Roblox development group capable of full game production. From concept and environment design to scripting, UI, and final polish, we handle the entire pipeline with professionalism and transparency.</p>
+  </div>
+</section>
+
+<section class="services">
+  <h2>Our Services</h2>
+  <ul>
+    <li>Complete game development</li>
+    <li>High-quality maps & environments</li>
+    <li>Advanced scripting & systems</li>
+    <li>UI / UX design</li>
+    <li>Optimization & polishing</li>
+    <li>Ongoing support & updates</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Our Work</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="images/project1.png" alt="Project">
+      <h3>Project Name</h3>
+      <p>Custom environment and gameplay systems.</p>
+    </div>
+    <div class="card">
+      <img src="images/project2.png" alt="Project">
+      <h3>Project Name</h3>
+      <p>Interior design and optimization.</p>
+    </div>
+    <div class="card">
+      <img src="images/project3.png" alt="Project">
+      <h3>Project Name</h3>
+      <p>Terrain, lighting, and visual polish.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Our Team</h2>
+  <div class="team">
+    <div><h3>Builders</h3><p>Maps, assets, and environments</p></div>
+    <div><h3>Scripters</h3><p>Gameplay systems & backend</p></div>
+    <div><h3>UI Designers</h3><p>Clean and intuitive interfaces</p></div>
+    <div><h3>Managers</h3><p>Planning & communication</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Our Process</h2>
+  <div class="process">
+    <div><h3>Planning</h3><p>Scope, timeline, and goals</p></div>
+    <div><h3>Development</h3><p>Building and scripting</p></div>
+    <div><h3>Revisions</h3><p>Feedback & adjustments</p></div>
+    <div><h3>Delivery</h3><p>Final polish & handoff</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Pricing</h2>
+  <div class="pricing">
+    <div><h3>Small Projects</h3><p>Starting from $50+</p></div>
+    <div><h3>Medium Projects</h3><p>$150 – $500</p></div>
+    <div><h3>Large Games</h3><p>Custom quote</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Testimonials</h2>
+  <div class="testimonial">
+    <p>“Itarus Studios delivered exactly what we needed with great communication and quality work.”</p>
+    <strong>— Client Review</strong>
+  </div>
+</section>
+
+<section>
+  <h2>Payment & Terms</h2>
+  <div class="about">
+    <p><strong>Accepted payments:</strong> PayPal, Crypto, Gift Cards, Chime</p>
+    <p><strong>Terms:</strong> 30–50% upfront before work begins. Remaining balance on completion. No rev-share-only projects.</p>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Contact Us</h2>
+  <p>Start your project with Itarus Studios.</p>
+  <a href="#">Discord: itarus.contact</a>
+</section>
+
+<footer>
+  © 2026 Itarus Studios — Roblox Development Group
+</footer>
+
+</body>
+</html>
